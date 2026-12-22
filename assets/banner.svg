@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Durvesh Gurav — Computer Engineering student, builder and video creator from India">
+  <rect width="1200" height="300" fill="#0f2a4a"/>
+  <rect y="292" width="1200" height="8" fill="#f59e0b"/>
+  <g fill="none" stroke="#38bdf8" stroke-opacity="0.35">
+    <circle cx="1010" cy="150" r="42"/>
+    <circle cx="1010" cy="150" r="82"/>
+    <circle cx="1010" cy="150" r="122"/>
+  </g>
+  <circle cx="1010" cy="150" r="7" fill="#f59e0b"/>
+  <circle cx="1078" cy="96" r="6" fill="#38bdf8"/>
+  <circle cx="940" cy="205" r="5" fill="#ffffff"/>
+  <text x="64" y="104" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="700" fill="#ffffff">Durvesh Gurav</text>
+  <text x="66" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#cbd5e1">Computer Engineering student · Builder · Video creator</text>
+  <text x="66" y="198" font-family="Segoe UI, Arial, sans-serif" font-size="21" fill="#93c5fd">I build practical tools for students and creators — and ship them.</text>
+  <text x="66" y="244" font-family="Segoe UI, Arial, sans-serif" font-size="17" letter-spacing="2" fill="#fbbf24">INDIA · OPEN SOURCE · BUILDING IN PUBLIC</text>
+</svg>

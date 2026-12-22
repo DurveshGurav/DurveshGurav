@@ -1,91 +1,169 @@
 <div align="center">
 
-# Hi, I'm Durvesh Gurav 👋
+<img src="assets/banner.svg" alt="Durvesh Gurav — Computer Engineering student, builder and video creator from India" width="100%" />
 
-### Student developer from India building free, open-source tools for students & creators
+[![GitHub](https://img.shields.io/badge/GitHub-DurveshGurav-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DurveshGurav)
+[![Instagram](https://img.shields.io/badge/Instagram-%40clipsterrr011-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/clipsterrr011/)
+[![India](https://img.shields.io/badge/Based_in-India-0f2a4a?style=for-the-badge)](https://github.com/DurveshGurav)
 
-**I don't just learn by watching tutorials — I ship tools people can actually use.**
-
-[![GitHub followers](https://img.shields.io/github/followers/DurveshGurav?style=for-the-badge&logo=github&label=Follow&color=181717)](https://github.com/DurveshGurav)
-[![Public repos](https://img.shields.io/badge/Public%20Repos-7-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DurveshGurav?tab=repositories)
-[![Live tools](https://img.shields.io/badge/Live%20Tools-2-16A34A?style=for-the-badge&logo=googlechrome&logoColor=white)](#-featured-projects)
+**I don't just learn by watching tutorials — I build tools people can actually use, test them, and ship them.**
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+## 👋 About me
 
-### 🎣 [HookForge](https://github.com/DurveshGurav/HookForge) — *Your first 5 seconds decide everything*
+I'm a **Computer Engineering student from India** who builds at the intersection of software and short-form video. My projects start from real problems — finding internships, preparing for vivas, making a Reel's first five seconds count — and end as working products with tests, documentation, and a live demo wherever possible.
 
-A free, **offline-first pre-upload toolkit for Shorts & Reels creators**. Paste your hook, get a score with fixes, generate your full upload pack, and check readiness before you post — no signup, no API key.
+- 🎓 Computer Engineering student
+- 🛠️ Builder of student and creator tools
+- 🎬 Short-form video creator — hooks, pacing, retention, and motion design
+- 🌱 Interested in open-source tools that solve a problem in a new way
+- 🇮🇳 Building from India, for students and creators everywhere
 
-- 📊 Hook scoring with clear, actionable fixes
-- 📚 **375 readymade templates** — hooks, titles, captions, CTAs, hashtags & more
-- 📦 Upload Pack: titles, descriptions, captions, pinned comments, alt text
-- ✅ Safe zones, thumbnail checker, subtitles, posting planner & readiness score
-- 📱 Installable like an app (PWA) on mobile & laptop — works offline after first load
-- 🧪 120/120 tests passing
+---
 
-[![Live Demo](https://img.shields.io/badge/▶%20Try%20HookForge-Live%20Demo-7C3AED?style=for-the-badge)](https://durveshgurav.github.io/HookForge/)
-[![Star HookForge](https://img.shields.io/github/stars/DurveshGurav/HookForge?style=for-the-badge&logo=github&label=Star%20HookForge&color=F59E0B)](https://github.com/DurveshGurav/HookForge)
+## 🚀 Featured projects
 
-### 📓 [VivaReady](https://github.com/DurveshGurav/VivaReady) — *Practical journal + viva, sorted*
+### 🎯 [InternshipRadar India](https://github.com/DurveshGurav/InternshipRadar-India)
 
-A free, open-source tool for students: generate your **Practical Journal** and prepare for your **viva** from the same place, then print/save as PDF.
+**Internships for Indian students — by department first, matched to your education level and skills.**
 
-- ✍️ Journal generator with a clean, printable format
-- 🎤 Viva question cards for last-minute preparation
-- 🌌 Dark-glass interactive UI with theme switching
-- 🆓 Free & open source (MIT)
+A multi-page internship discovery platform that aggregates listings from **75 verified Indian company boards** and public job APIs, then helps students find, compare, and track opportunities.
 
-[![Live Demo](https://img.shields.io/badge/▶%20Try%20VivaReady-Live%20Demo-2563EB?style=for-the-badge)](https://durveshgurav.github.io/VivaReady/)
-[![Star VivaReady](https://img.shields.io/github/stars/DurveshGurav/VivaReady?style=for-the-badge&logo=github&label=Star%20VivaReady&color=F59E0B)](https://github.com/DurveshGurav/VivaReady)
+- **2,338 listings** in the latest verified dataset, including **1,834 India listings** and **260 internships**
+- 16 departments — IT, Data, Design, Marketing, Sales, HR, Finance, Operations, and more
+- Student levels: **12th pass, Diploma, Degree, and PG**
+- Interactive geographic India map with a live state inspector
+- Profile and skills hub, weighted match scoring, application tracker, alerts, and analytics dashboard
+- Tactile 3D cards, flip-for-intel details, themes, keyboard shortcuts, and Hindi/English UI
+- Auto-refresh architecture designed to check sources every 6 hours through GitHub Actions
+- **123/123 tests passing**
+
+`React` · `TypeScript` · `Framer Motion` · `Vite` · `GitHub Actions` · `localStorage`
+
+[![Repository](https://img.shields.io/badge/View-Repository-0f2a4a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DurveshGurav/InternshipRadar-India)
+[![Stars](https://img.shields.io/github/stars/DurveshGurav/InternshipRadar-India?style=for-the-badge&logo=github&label=Stars&color=f59e0b)](https://github.com/DurveshGurav/InternshipRadar-India/stargazers)
+
+### 🎣 [HookForge](https://github.com/DurveshGurav/HookForge)
+
+**Your first five seconds decide everything.**
+
+A free, offline-first pre-upload toolkit for Shorts and Reels creators. Score a hook, fix weak points, generate an upload pack, and check readiness before posting — no signup and no API key required.
+
+- Hook scoring with clear, actionable fixes
+- **375 readymade templates** for hooks, titles, captions, CTAs, hashtags, and more
+- Upload pack, safe-zone checks, thumbnail checker, subtitles, and posting planner
+- Installable PWA that works offline after first load
+- **120/120 tests passing**
+
+[![Live demo](https://img.shields.io/badge/Try-HookForge_Live-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://durveshgurav.github.io/HookForge/)
+[![Repository](https://img.shields.io/badge/View-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DurveshGurav/HookForge)
+
+### 📓 [VivaReady](https://github.com/DurveshGurav/VivaReady)
+
+**Practical journal + viva preparation, sorted.**
+
+A free, open-source student tool for generating a practical journal and preparing viva questions from the same place, with print/PDF-friendly output.
+
+- Journal generator with a clean, printable format
+- Viva question cards for focused last-minute preparation
+- Interactive dark-glass UI with theme switching
+- Free and open source under the MIT licence
+
+[![Live demo](https://img.shields.io/badge/Try-VivaReady_Live-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://durveshgurav.github.io/VivaReady/)
+[![Repository](https://img.shields.io/badge/View-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DurveshGurav/VivaReady)
 
 ### ☕ [30-Days-Of-Java](https://github.com/DurveshGurav/30-Days-Of-Java)
 
-A 30-day, step-by-step Java challenge — from JDK setup, core syntax, OOP, collections and file I/O to Java Swing GUI apps and **5 playable 2D games**: Whac-A-Mole, Tic-Tac-Toe, Snake, Sudoku and Pac-Man.
+A step-by-step 30-day Java challenge covering JDK setup, core syntax, OOP, collections, file I/O, Java Swing GUI apps, and **five playable 2D games**: Whac-A-Mole, Tic-Tac-Toe, Snake, Sudoku, and Pac-Man.
 
-[![Star 30-Days-Of-Java](https://img.shields.io/github/stars/DurveshGurav/30-Days-Of-Java?style=for-the-badge&logo=github&label=Star&color=F59E0B)](https://github.com/DurveshGurav/30-Days-Of-Java)
+[![Repository](https://img.shields.io/badge/View-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DurveshGurav/30-Days-Of-Java)
+[![Stars](https://img.shields.io/github/stars/DurveshGurav/30-Days-Of-Java?style=for-the-badge&logo=github&label=Stars&color=f59e0b)](https://github.com/DurveshGurav/30-Days-Of-Java/stargazers)
 
 ---
 
-## 🛠️ More Projects
+## 🔨 Currently building
+
+### Developer Suite — in development
+
+A suite of five developer-focused applications, currently being tested and refined before public release:
+
+| App | Focus |
+|---|---|
+| **OrbitDesk AI** | AI coding-agent workspace with skills, usage tracking, and provider controls |
+| **ClipSmith** | PC-first short-form video clipper with captions and an inbuilt editor |
+| **SortNest** | Fast Rust-powered file organizer and uninstaller |
+| **RepoScope** | Interactive GitHub repository comparison and scoring |
+| **Devfolio Studio** | Generate a developer portfolio from a GitHub profile |
+
+> These are intentionally labelled **in development** until each one is tested and ready to publish.
+
+---
+
+## 🧰 Tech stack
+
+### Languages
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### Frameworks, tools, and creative tech
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
+
+---
+
+## 🎬 Creator side
+
+I also create and edit short-form videos, with a focus on:
+
+- Strong hooks in the first seconds
+- Fast pacing and a payoff held to the end
+- Smooth camera movement, captions, sound design, and visual retention
+- Turning long footage into standalone, high-retention Reels and Shorts
+
+Find my clips on Instagram: **[@clipsterrr011](https://www.instagram.com/clipsterrr011/)**
+
+---
+
+## 📚 More projects
 
 | Project | What it is |
 |---|---|
-| 🛒 [**ElectroBuy**](https://github.com/DurveshGurav/ElectroBuy) | Web development microproject — an e-commerce style website built with my team |
-| 🎓 [**Fr.-Agnel-Clone**](https://github.com/DurveshGurav/Fr.-Agnel-Clone) | Web development microproject — a college website clone built with my team |
-| 🌐 [**MY-FIRST-PAGE**](https://github.com/DurveshGurav/MY-FIRST-PAGE) | Where it all started — my first web page |
+| 🛒 [**ElectroBuy**](https://github.com/DurveshGurav/ElectroBuy) | E-commerce-style web development microproject built with my team |
+| 🎓 [**Fr.-Agnel-Clone**](https://github.com/DurveshGurav/Fr.-Agnel-Clone) | College website clone built as a web development microproject |
+| 🌐 [**MY-FIRST-PAGE**](https://github.com/DurveshGurav/MY-FIRST-PAGE) | My first web page — where the journey started |
 
 ---
 
-## 💻 Tech I Use
+## 🎯 What I'm focused on
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
-
----
-
-## 🎯 What I'm About
-
-- 🔨 **Building in public** — free tools for students and creators, shipped fast and improved from real feedback
-- 🎬 **Creator at heart** — obsessed with hooks, pacing and retention: the first seconds decide everything
-- 📚 **Learning by shipping** — every project here started as *"can I build this?"*
-- 🌱 **Currently exploring** — open-source tools nobody has built yet
+- Building useful open-source products for students and creators
+- Turning real workflows into polished, testable software
+- Learning by shipping, measuring feedback, and improving in public
+- Exploring AI-assisted development, video tooling, and interactive 2D/3D interfaces
 
 ---
 
 <div align="center">
 
-### ⭐ If a tool here helped you, a star means a lot — it tells me to build the next one.
+### ⭐ If a project here helps you, a star helps me decide what to build next.
 
-**[🎣 Try HookForge](https://durveshgurav.github.io/HookForge/) · [📓 Try VivaReady](https://durveshgurav.github.io/VivaReady/) · [☕ Learn Java in 30 Days](https://github.com/DurveshGurav/30-Days-Of-Java)**
+**[🎯 InternshipRadar India](https://github.com/DurveshGurav/InternshipRadar-India) · [🎣 Try HookForge](https://durveshgurav.github.io/HookForge/) · [📓 Try VivaReady](https://durveshgurav.github.io/VivaReady/)**
 
 </div>
