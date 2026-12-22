@@ -3,7 +3,6 @@
 <img src="assets/banner.svg" alt="Durvesh Gurav — Computer Engineering student, builder and video creator from India" width="100%" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-DurveshGurav-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DurveshGurav)
-[![Instagram](https://img.shields.io/badge/Instagram-%40clipsterrr011-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/clipsterrr011/)
 [![India](https://img.shields.io/badge/Based_in-India-0f2a4a?style=for-the-badge)](https://github.com/DurveshGurav)
 
 **I don't just learn by watching tutorials — I build tools people can actually use, test them, and ship them.**
@@ -137,7 +136,6 @@ I also create and edit short-form videos, with a focus on:
 - Smooth camera movement, captions, sound design, and visual retention
 - Turning long footage into standalone, high-retention Reels and Shorts
 
-Find my clips on Instagram: **[@clipsterrr011](https://www.instagram.com/clipsterrr011/)**
 
 ---
 
