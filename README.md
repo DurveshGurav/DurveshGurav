@@ -45,6 +45,24 @@ A multi-page internship discovery platform that aggregates listings from **75 ve
 [![Repository](https://img.shields.io/badge/View-Repository-0f2a4a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DurveshGurav/InternshipRadar-India)
 [![Stars](https://img.shields.io/github/stars/DurveshGurav/InternshipRadar-India?style=for-the-badge&logo=github&label=Stars&color=f59e0b)](https://github.com/DurveshGurav/InternshipRadar-India/stargazers)
 
+### 🛡️ [SafeDrop](https://github.com/DurveshGurav/SafeDrop)
+
+**Drop anything. Share safely.**
+
+A worldwide, privacy-true web tool: drop a screenshot, photo, PDF, text, link, or QR code and SafeDrop auto-detects and blurs private data — OTPs, cards, phone numbers, emails, UPI/IBAN, API keys, GPS metadata, and scam links — before you share. **Nothing uploads:** all scanning and redaction runs locally in your browser, with no login.
+
+- Image, PDF, text, and link/QR shields with a movable/resizable blur editor and before/after preview
+- Country-aware detectors with checksum validation, contextual label detection, confidence scores, and a post-redaction audit
+- Safety Score, scam verdicts with plain-language reasons, and EXIF/GPS stripping
+- **185-language selector**, themes, and an installable PWA
+- **426/426 tests passing**
+
+`React` · `TypeScript` · `Vite` · `Tesseract.js OCR` · `Canvas` · `PWA`
+
+[![Live demo](https://img.shields.io/badge/Try-SafeDrop_Live-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://durveshgurav.github.io/SafeDrop/)
+[![Repository](https://img.shields.io/badge/View-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DurveshGurav/SafeDrop)
+[![Stars](https://img.shields.io/github/stars/DurveshGurav/SafeDrop?style=for-the-badge&logo=github&label=Stars&color=f59e0b)](https://github.com/DurveshGurav/SafeDrop/stargazers)
+
 ### 🎣 [HookForge](https://github.com/DurveshGurav/HookForge)
 
 **Your first five seconds decide everything.**
