@@ -25,6 +25,24 @@ I'm a **Computer Engineering student from India** who builds at the intersection
 
 ## 🚀 Featured projects
 
+### 🧠 [BrainClip Studio](https://github.com/DurveshGurav/BrainClip-Studio)
+
+**Drop a long video. Get viral clips.**
+
+A free, local-first AI clip maker for Windows that scores every clip for engagement *before* it cuts — then lets you edit it in a built-in CapCut-style timeline editor. No account, no license key, no credits, no watermark.
+
+- **Engagement Brain** scores each clip 0–100 (S–F grade) on hook, emotion, pacing, payoff, audio, motion, and loop potential, with plain-English reasons and fixes
+- **Podcast mode** (camera cuts to whoever is speaking), **Gaming mode** (facecam overlay + peak zoom), **Stream mode**, and General mode
+- **12 one-click templates** (+ save your own) and **28 caption styles** with live preview — captions OFF exports a fully clean video
+- **Timeline editor**: multi-track (title / captions / video filmstrip / audio waveform), drag captions and titles, reframe the camera, trim, split, speed, music, undo/redo
+- **Live dashboard** that auto-clips YouTube / Twitch / Kick streams chunk by chunk with Brain score badges
+- Runs locally on your PC; bring your own free Groq API key
+
+`Python` · `FFmpeg` · `faster-whisper` · `yt-dlp` · `Groq LLM` · `OpenCV`
+
+[![Repository](https://img.shields.io/badge/View-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DurveshGurav/BrainClip-Studio)
+[![Stars](https://img.shields.io/github/stars/DurveshGurav/BrainClip-Studio?style=for-the-badge&logo=github&label=Stars&color=f59e0b)](https://github.com/DurveshGurav/BrainClip-Studio/stargazers)
+
 ### 🎯 [InternshipRadar India](https://github.com/DurveshGurav/InternshipRadar-India)
 
 **Internships for Indian students — by department first, matched to your education level and skills.**
@@ -180,6 +198,6 @@ I also create and edit short-form videos, with a focus on:
 
 ### ⭐ If a project here helps you, a star helps me decide what to build next.
 
-**[🎯 InternshipRadar India](https://github.com/DurveshGurav/InternshipRadar-India) · [🎣 Try HookForge](https://durveshgurav.github.io/HookForge/) · [📓 Try VivaReady](https://durveshgurav.github.io/VivaReady/)**
+**[🧠 BrainClip Studio](https://github.com/DurveshGurav/BrainClip-Studio) · [🎯 InternshipRadar India](https://github.com/DurveshGurav/InternshipRadar-India) · [🛡️ Try SafeDrop](https://durveshgurav.github.io/SafeDrop/) · [🎣 Try HookForge](https://durveshgurav.github.io/HookForge/) · [📓 Try VivaReady](https://durveshgurav.github.io/VivaReady/)**
 
 </div>
