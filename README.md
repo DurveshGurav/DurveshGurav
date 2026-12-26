@@ -29,7 +29,7 @@ I'm a **Computer Engineering student from India** who builds at the intersection
 
 **Drop a long video. Get viral clips.**
 
-A free, local-first AI clip maker for Windows that scores every clip for engagement *before* it cuts — then lets you edit it in a built-in CapCut-style timeline editor. No account, no license key, no credits, no watermark.
+A free, local-first AI clip maker for **Windows desktop** that scores every clip for engagement *before* it cuts — then lets you edit it in a built-in CapCut-style timeline editor. No account, no license key, no credits, no watermark, and everything is unlocked.
 
 - **Engagement Brain** scores each clip 0–100 (S–F grade) on hook, emotion, pacing, payoff, audio, motion, and loop potential, with plain-English reasons and fixes
 - **Podcast mode** (camera cuts to whoever is speaking), **Gaming mode** (facecam overlay + peak zoom), **Stream mode**, and General mode
@@ -55,11 +55,12 @@ A multi-page internship discovery platform that aggregates listings from **75 ve
 - Interactive geographic India map with a live state inspector
 - Profile and skills hub, weighted match scoring, application tracker, alerts, and analytics dashboard
 - Tactile 3D cards, flip-for-intel details, themes, keyboard shortcuts, and Hindi/English UI
-- Auto-refresh architecture designed to check sources every 6 hours through GitHub Actions
+- Separate pages for Home, Find, Departments, Dashboard, Profile & Skills, Tracker, Alerts, Companies, and Guide — one job per screen
 - **123/123 tests passing**
 
 `React` · `TypeScript` · `Framer Motion` · `Vite` · `GitHub Actions` · `localStorage`
 
+[![Live demo](https://img.shields.io/badge/Try-InternshipRadar_Live-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://durveshgurav.github.io/InternshipRadar-India/)
 [![Repository](https://img.shields.io/badge/View-Repository-0f2a4a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DurveshGurav/InternshipRadar-India)
 [![Stars](https://img.shields.io/github/stars/DurveshGurav/InternshipRadar-India?style=for-the-badge&logo=github&label=Stars&color=f59e0b)](https://github.com/DurveshGurav/InternshipRadar-India/stargazers)
 
@@ -72,7 +73,8 @@ A worldwide, privacy-true web tool: drop a screenshot, photo, PDF, text, link, o
 - Image, PDF, text, and link/QR shields with a movable/resizable blur editor and before/after preview
 - Country-aware detectors with checksum validation, contextual label detection, confidence scores, and a post-redaction audit
 - Safety Score, scam verdicts with plain-language reasons, and EXIF/GPS stripping
-- **185-language selector**, themes, and an installable PWA
+- **185-language selector** (English/Hindi full UI, 22 major languages core-translated, the rest clearly labelled English fallback, with RTL support), themes, and an installable PWA
+- Focused v5: image, text, link/QR, and PDF shields — no video feature, so the core privacy workflow stays sharp
 - **426/426 tests passing**
 
 `React` · `TypeScript` · `Vite` · `Tesseract.js OCR` · `Canvas` · `PWA`
@@ -103,6 +105,7 @@ A free, offline-first pre-upload toolkit for Shorts and Reels creators. Score a 
 A free, open-source student tool for generating a practical journal and preparing viva questions from the same place, with print/PDF-friendly output.
 
 - Journal generator with a clean, printable format
+- Mock Viva Simulator, spaced repetition, readiness dashboard, and keyboard-driven Viva Mode
 - Viva question cards for focused last-minute preparation
 - Interactive dark-glass UI with theme switching
 - Free and open source under the MIT licence
