@@ -174,6 +174,23 @@ A suite of five developer-focused applications, currently being tested and refin
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
 
+### AI, media, and document tech
+
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![yt-dlp](https://img.shields.io/badge/yt--dlp-FF0000?style=for-the-badge&logo=youtube&logoColor=white)
+![Whisper](https://img.shields.io/badge/faster--whisper-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Tesseract OCR](https://img.shields.io/badge/Tesseract_OCR-0f2a4a?style=for-the-badge)
+![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)
+
+Used across BrainClip Studio (FFmpeg, faster-whisper, yt-dlp, OpenCV), SafeDrop (Tesseract.js OCR, Canvas, PWA), and my motion-graphics video work (Three.js, FFmpeg).
+
+### Testing and shipping
+
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Headless_QA-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+
+Every flagship ships with automated tests, phone-size visual QA, a README with real screenshots, and a live demo wherever possible — tested first, published second.
+
 ---
 
 ## 🎬 Creator side
