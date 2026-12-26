@@ -23,6 +23,16 @@ I'm a **Computer Engineering student from India** who builds at the intersection
 
 ---
 
+## 🎯 Current focus — December 2026
+
+- **Creator tools:** BrainClip Studio — scoring clips before cutting, podcast/gaming/stream modes, and a timeline editor creators can actually finish in
+- **Privacy tools:** SafeDrop — on-device redaction for screenshots, PDFs, text, links, and QR codes, with nothing uploaded
+- **Student tools:** InternshipRadar India and VivaReady — department-first internship discovery and practical/viva preparation
+- **Short-form craft:** hooks in the first seconds, fast pacing, smooth camera movement, karaoke captions, and a payoff held to the end
+- **Shipping rule:** test every build first, publish only when it works, and keep the README honest about limits
+
+---
+
 ## 🚀 Featured projects
 
 ### 🧠 [BrainClip Studio](https://github.com/DurveshGurav/BrainClip-Studio)
