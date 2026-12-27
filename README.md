@@ -197,9 +197,11 @@ Every flagship ships with automated tests, phone-size visual QA, a README with r
 
 I also create and edit short-form videos, with a focus on:
 
-- Strong hooks in the first seconds
-- Fast pacing and a payoff held to the end
-- Smooth camera movement, captions, sound design, and visual retention
+- Strong hooks in the first seconds, with the topic clear from frame one
+- A new visual beat roughly every second and a payoff held to the end
+- Director-style camera work — dolly, truck, orbit, crash-zoom, and whip-pan instead of plain static shots
+- Transitions instead of direct cuts: zoom-through, morph, match-cut, and blur-wipe
+- Kinetic captions, realism-first physics, textured environments, and sound design synced to every beat
 - Turning long footage into standalone, high-retention Reels and Shorts
 
 
