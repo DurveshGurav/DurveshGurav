@@ -29,6 +29,7 @@ I'm a **Computer Engineering student from India** who builds at the intersection
 - **Privacy tools:** SafeDrop — on-device redaction for screenshots, PDFs, text, links, and QR codes, with nothing uploaded
 - **Student tools:** InternshipRadar India and VivaReady — department-first internship discovery and practical/viva preparation
 - **Short-form craft:** hooks in the first seconds, fast pacing, smooth camera movement, karaoke captions, and a payoff held to the end
+- **Programmatic video:** building a code-driven animation pipeline (Remotion, GSAP, HyperFrames, FFmpeg) with a strict director-style QC checklist — topic clarity, beat pacing, transitions, realism, and humanistic voice
 - **Shipping rule:** test every build first, publish only when it works, and keep the README honest about limits
 
 ---
