@@ -184,6 +184,8 @@ A suite of five developer-focused applications, currently being tested and refin
 
 Used across BrainClip Studio (FFmpeg, faster-whisper, yt-dlp, OpenCV), SafeDrop (Tesseract.js OCR, Canvas, PWA), and my motion-graphics video work (Three.js, FFmpeg).
 
+**Programmatic video pipeline:** Remotion · GSAP · HyperFrames · Piper TTS · Auto-Editor — code-driven scenes, frame-seeked animation, local voiceover, silence cutting, word-timed karaoke captions, and FFmpeg finishing.
+
 ### Testing and shipping
 
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
