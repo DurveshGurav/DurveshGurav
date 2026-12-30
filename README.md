@@ -63,7 +63,7 @@ A bite-size Java learning game with **66 levels** across Basic, Beginner, Medium
 - **Game loop:** XP, coins, hearts, streaks, daily quests, badges, and boss levels
 - **Coins you earn** on passing levels pay for hints and heart refills
 - **Journey showcase:** stars, completion dates, section trophies, and downloadable certificates
-- **21 languages** including Hindi, Hinglish, and Arabic (RTL), with English fallback
+- **English only** — simple, clear English everywhere
 - **Free and offline:** installable PWA, progress saved on your device, no account needed
 
 `JavaScript` · `PWA` · `localStorage` · `i18n / RTL` · `Offline-first`
