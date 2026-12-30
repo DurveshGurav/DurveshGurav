@@ -54,6 +54,24 @@ A free, local-first AI clip maker for **Windows desktop** that scores every clip
 [![Repository](https://img.shields.io/badge/View-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DurveshGurav/BrainClip-Studio)
 [![Stars](https://img.shields.io/github/stars/DurveshGurav/BrainClip-Studio?style=for-the-badge&logo=github&label=Stars&color=f59e0b)](https://github.com/DurveshGurav/BrainClip-Studio/stargazers)
 
+### ☕ [JavaQuest](https://github.com/DurveshGurav/JavaQuest)
+
+**Learn Java by playing — no login, no ads, works offline.**
+
+A bite-size Java learning game with **66 levels** across Basic, Beginner, Medium, Intermediate, Advanced, and Expert — tap, fill, and order code pieces instead of staring at long lectures.
+
+- **Game loop:** XP, coins, hearts, streaks, daily quests, badges, and boss levels
+- **Coins you earn** on passing levels pay for hints and heart refills
+- **Journey showcase:** stars, completion dates, section trophies, and downloadable certificates
+- **21 languages** including Hindi, Hinglish, and Arabic (RTL), with English fallback
+- **Free and offline:** installable PWA, progress saved on your device, no account needed
+
+`JavaScript` · `PWA` · `localStorage` · `i18n / RTL` · `Offline-first`
+
+[![Live demo](https://img.shields.io/badge/Play-JavaQuest_Live-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://durveshgurav.github.io/JavaQuest/)
+[![Repository](https://img.shields.io/badge/View-Repository-0f2a4a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DurveshGurav/JavaQuest)
+[![Stars](https://img.shields.io/github/stars/DurveshGurav/JavaQuest?style=for-the-badge&logo=github&label=Stars&color=f59e0b)](https://github.com/DurveshGurav/JavaQuest/stargazers)
+
 ### 🎯 [InternshipRadar India](https://github.com/DurveshGurav/InternshipRadar-India)
 
 **Internships for Indian students — by department first, matched to your education level and skills.**
