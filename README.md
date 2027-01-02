@@ -21,7 +21,8 @@
 ### 🎬 [BrainClip Studio](https://github.com/DurveshGurav/BrainClip-Studio)
 Local AI clip maker for Windows. Scores clips 0–100, adds captions, timeline editor, 12 templates.
 
-[![GitHub](https://img.shields.io/badge/View_on_GitHub-111827?style=for-the-badge&logo=github)](https://github.com/DurveshGurav/BrainClip-Studio)
+[![Download](https://img.shields.io/badge/⬇_Download-16a34a?style=for-the-badge)](https://github.com/DurveshGurav/BrainClip-Studio/releases)
+[![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github)](https://github.com/DurveshGurav/BrainClip-Studio)
 
 </td>
 <td width="50%" valign="top">
